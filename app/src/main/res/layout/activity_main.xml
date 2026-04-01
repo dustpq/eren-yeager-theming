@@ -11,8 +11,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
-        android:text="CodeZen"
+        android:text="@string/app_name"
         android:textAlignment="center"
+        android:textColor="#ffef476f"
         android:textSize="40sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -23,8 +24,9 @@
         android:layout_width="300dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="A quote in 20sp and #073b4c with 8dp padding.\n\n“Rest and be kind, you don’t have to prove anything.”\n – Jack Kerouac"
+        android:text="@string/mainQuote"
         android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.Quote"
         app:layout_constraintEnd_toEndOf="@+id/banner"
         app:layout_constraintStart_toStartOf="@+id/banner"
         app:layout_constraintTop_toBottomOf="@+id/banner" />
@@ -34,7 +36,8 @@
         android:layout_width="300dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="“There are only two ways to live your life. One is as if nothing is a miracle. The other is as if everything is a miracle.”\n – Albert Einstein"
+        android:fontFamily="@font/homemade_apple"
+        android:text="@string/secondQuote"
         android:textAlignment="center"
         app:layout_constraintEnd_toEndOf="@+id/mainQuote"
         app:layout_constraintStart_toStartOf="@+id/mainQuote"
@@ -48,5 +51,8 @@
         app:layout_constraintEnd_toEndOf="@+id/heading"
         app:layout_constraintStart_toStartOf="@+id/heading"
         app:layout_constraintTop_toBottomOf="@+id/heading"
-        app:srcCompat="@android:drawable/ic_menu_gallery" />
+        app:srcCompat="@drawable/eren"
+        android:scaleType="centerInside"
+        android:scaleX="7"
+        android:scaleY="1.4"/>
 </androidx.constraintlayout.widget.ConstraintLayout>
